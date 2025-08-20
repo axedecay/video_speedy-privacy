@@ -24,7 +24,7 @@ _Read this in other languages: [English](#english) | [한국어](#한국어)_
 
 #### Chrome 웹 스토어에서
 
-[Chrome 웹 스토어에서 설치하기](https://chrome.google.com/webstore) (준비 중)
+[Chrome 웹 스토어에서 설치하기](https://chromewebstore.google.com/detail/video-speedy/kbonehfggkkilaenjfoahkfnnekbohjc)
 
 ### ⌨️ 기본 키보드 단축키
 
@@ -79,7 +79,7 @@ Control playback speed instantly on any video site without complex menus or righ
 
 #### From Chrome Web Store
 
-[Install from the Chrome Web Store](https://chrome.google.com/webstore) (Coming Soon)
+[Install from the Chrome Web Store](https://chromewebstore.google.com/detail/video-speedy/kbonehfggkkilaenjfoahkfnnekbohjc)
 
 ### ⌨️ Default Keyboard Shortcuts
 
