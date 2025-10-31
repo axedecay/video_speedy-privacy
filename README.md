@@ -31,7 +31,7 @@ _Read this in other languages: [English](#english) | [한국어](#한국어)_
 - **[** - 속도를 0.25x 감소
 - **]** - 속도를 0.25x 증가
 - **R** - 정상 속도로 재설정 (1.0x)
-- **V** - 현재 재생 속도 표시
+- **D** - 현재 재생 속도 표시
 
 ### 🚀 사용 방법
 
@@ -86,7 +86,7 @@ Control playback speed instantly on any video site without complex menus or righ
 - **[** - Decrease speed by 0.25x
 - **]** - Increase speed by 0.25x
 - **R** - Reset to normal speed (1.0x)
-- **V** - Show current playback speed
+- **D** - Show current playback speed
 
 ### 🚀 How to Use
 
